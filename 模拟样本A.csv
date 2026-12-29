@@ -1,0 +1,26 @@
+product,stars,review
+Model A,1,Bluetooth disconnects every morning right in the middle of printing USPS 4x6 shipping labels.
+Model A,2,My iPhone cannot pair via Bluetooth after the latest update and keeps timing out.
+Model A,1,Lost wireless connection after every single job and have to restart the printer constantly.
+Model A,2,Wifi setup drops daily and reconnect takes forever when batch printing FBA labels.
+Model A,1,Lost wireless connection after every single job and have to restart the printer constantly.
+Model A,1,Labels jam inside the feed roller whenever I load fanfold 4x6 thermal labels.
+Model A,2,Barcodes come out too faint for the UPS driver to scan at pickup.
+Model A,5,Fast shipping and prints crisp 4x6 labels for my Etsy shop.
+Model B,1,It skips two 4x6 labels every time I print and wastes half the roll.
+Model B,2,Paper jams constantly on long runs even with standard thermal shipping labels.
+Model B,1,Feed roller gets stuck and pulls labels crooked after ten sheets.
+Model B,2,Labels are still misaligned after running auto calibration three times.
+Model B,2,Windows 11 driver fails to install and USB port is not recognized at all.
+Model B,1,"No Bluetooth issues at all, but it skips every third label and wastes paper."
+Model B,1,"Very disappointed, total waste of money and returning tomorrow."
+Model B,3,"Average print speed, works okay for occasional packages."
+Model C,1,Print is super blurry and the USPS tracking barcode is completely unreadable.
+Model C,2,The barcode looks faded with white streaks down the middle of every shipping label.
+Model C,1,Text is way too light to read even when darkness is turned up to maximum.
+Model C,2,MacOS Sonoma driver installation failed and the setup installer crashes immediately.
+Model C,1,The mobile app requires a monthly subscription fee just to unlock basic label templates.
+Model C,2,Arrived with a cracked cover and missing power adapter inside the box.
+Model C,2,Bluetooth pairing failed on both Android and iPhone out of the box.
+Model C,4,Good value for small business shipping.
+Model C,0,Corrupted export row

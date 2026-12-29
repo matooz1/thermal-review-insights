@@ -1,0 +1,13 @@
+ASIN,product,date,rating,title,review
+B09TEST001,Shop X,2026-12-18,1.0 out of 5 stars,Cannot scan,"Faded print, USPS barcode completely unreadable at the post office."
+B09TEST001,Shop X,2026-12-19,2.0 out of 5 stars,Blank sheets,"Prints blank labels with light white streaks even on maximum darkness."
+B09TEST001,Shop X,2026-12-20,1.0 out of 5 stars,Broken on arrival,"Arrived damaged with a cracked cover and missing power cable in the box."
+B09TEST001,Shop X,2026-12-21,5.0 out of 5 stars,Works great,"Easy setup for Shopify orders."
+B09TEST001,Shop X,2026-12-21,Invalid,Bad row,"Broken star format row"
+B09TEST002,Shop Y,2026-12-18,1.0 out of 5 stars,Blurry text,"Text is blurry and tracking barcode is smudged on every 4x6 label."
+B09TEST002,Shop Y,2026-12-19,2.0 out of 5 stars,Wifi unstable,"Wifi drops daily and Bluetooth keeps disconnecting on iPhone."
+B09TEST002,Shop Y,2026-12-20,1.0 out of 5 stars,Hidden paywall,"App requires a paid monthly subscription fee just to print custom templates."
+B09TEST002,Shop Y,2026-12-21,2.0 out of 5 stars,Mac error,"MacOS driver installer crashes during setup and USB is not detected."
+B09TEST002,Shop Y,2026-12-22,2.0 out of 5 stars,Dead unit,"Unit stopped working and wont turn on after two days of overheating."
+B09TEST002,Shop Y,2026-12-22,2.0 out of 5 stars,Dead unit,"Unit stopped working and wont turn on after two days of overheating."
+B09TEST002,Shop Y,2026-12-23,1.0 out of 5 stars,Returned,"Not worth the price, returned immediately."

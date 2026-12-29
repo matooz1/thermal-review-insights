@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>热敏打印机 · 竞品差评分析（双引擎版）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:28px 5%;max-width:1280px;background:#f2f5f6;color:#183343;font:14px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:#123449;color:#fff;padding:24px 28px;border-radius:14px}
+.kicker{color:#69dfc9;letter-spacing:1.8px;font-size:12px;font-weight:600}
+h1{margin:6px 0 10px;font-size:24px;font-weight:700}
+h2{margin:0 0 8px;font-size:18px;color:#123449}
+p{margin:6px 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 12px}
+button,label.btn,select,input[type=text],input[type=password]{font:inherit;border-radius:7px}
+button,label.btn{background:#fff;color:#123449;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid #cedbe0;cursor:pointer;font-weight:600;transition:.15s}
+button:hover,label.btn:hover{background:#edf7f5}
+label.btn.primary{background:#7be1c7;border-color:#7be1c7}
+label.btn.primary:hover{background:#62d7ba}
+button.accent{background:#119981;color:#fff;border-color:#119981}
+button.accent:hover{background:#0e826d}
+button.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)}
+button.ghost:hover{background:rgba(255,255,255,.22)}
+button:disabled{opacity:.55;cursor:not-allowed}
+select{background:#fff;color:#123449;padding:5px 10px;border:1px solid #cedbe0;cursor:pointer}
+.meta-line{font-size:12.5px;color:#c7dde6;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.engine-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(105,223,201,.16);color:#7be1c7;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:600}
+#msg{color:#ffcc88;margin-top:8px;font-size:13px;min-height:18px}
+section{background:#fff;padding:20px 24px;margin:16px 0;border-radius:12px;box-shadow:0 1px 3px rgba(18,52,73,.05)}
+b.em{color:#007565}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:13.5px}
+td,th{padding:9px 8px;border-bottom:1px solid #e3ecef;vertical-align:top;overflow-wrap:anywhere}
+th{color:#496472;font-weight:600;background:#f8fbfc}
+.bar{display:inline-block;height:10px;background:#119981;margin-right:8px;border-radius:2px;vertical-align:middle}
+aside{color:#57707c;font-size:12.5px;margin-bottom:10px}
+.stats-strip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13.5px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #e7eff2}
+.stat-chip{background:#f2f7f8;padding:3px 10px;border-radius:6px;color:#274454}
+.stat-chip.hi{background:#e1f6f0;color:#007565;font-weight:700}
+.stat-chip.warn{background:#fff4e2;color:#9a5b00;font-weight:600}
+.action-box{background:#f5fbf9;border-left:3px solid #119981;padding:10px 14px;border-radius:0 8px 8px 0;margin:8px 0}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;margin:2px 4px 0 0;font-weight:600}
+.tag.warn{background:#fff3dc;color:#995800}
+.tag.ok{background:#e2f6f0;color:#007565}
+.tag.ai{background:#e6f0ff;color:#1b52a8}
+.tag.edit{background:#f0eaff;color:#5a2ca0}
+.sub-note{color:#5d7480;font-size:12px;margin-top:3px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.filters button{padding:4px 11px;font-size:12.5px;font-weight:500}
+.filters button.active{background:#123449;color:#fff;border-color:#123449}
+#aiPanel{display:none;background:#f8fbfc;border:1px solid #d5e4e9;border-radius:10px;padding:16px 20px;margin:14px 0 0;color:#183343}
+#aiPanel.open{display:block}
+.grid-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:10px 0}
+.field label{display:block;font-size:12px;color:#4a6573;margin-bottom:4px;font-weight:600}
+.field input{width:100%;padding:7px 10px;border:1px solid #c9d8de;background:#fff;color:#183343}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.presets button{padding:3px 10px;font-size:12px;font-weight:500}
+pre.prompt-box{display:none;background:#102533;color:#d6ece8;padding:12px 14px;border-radius:8px;font:12px/1.55 Consolas,monospace;white-space:pre-wrap;margin:10px 0 0;max-height:260px;overflow:auto}
+pre.prompt-box.open{display:block}
+.print-only{display:none}
+@media print{
+  header{background:#fff;color:#123449;border:1px solid #cbd9de;padding:14px 18px}
+  .toolbar,.filters,#aiPanel,.no-print{display:none!important}
+  section,body{padding:0;box-shadow:none}
+  section{margin:10px 0;padding:10px 0;border-bottom:1px solid #dde7ea;border-radius:0}
+  select{display:none}
+  .print-only{display:inline!important;font-weight:600}
+  tr{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">AMAZON US　/　THERMAL LABEL PRINTERS　/　AI 自动化分析流</div>
+  <h1>热敏打印机 · 竞品差评分析</h1>
+  <div class="toolbar">
+    <label class="btn primary">导入 CSV<input hidden type="file" id="file" accept=".csv"></label>
+    <button onclick="loadSampleA()">恢复示例 A</button>
+    <button onclick="save('差评分析模板',sampleA)">下载标准模板</button>
+    <button onclick="downloadRows()">导出复核明细</button>
+    <button onclick="toggleAiPanel()" class="ghost" id="aiToggleBtn">大模型 API 引擎 / Prompt ▾</button>
+    <button onclick="print()">打印报告</button>
+  </div>
+  <div class="meta-line">
+    <span class="engine-pill" id="engineBadge">当前引擎：本地轻量模型（离线零配置）</span>
+    <span>兼容标准 3 列及卖家精灵 / Helium 10 多列 UTF-8 CSV（自动识别 product/rating/review 与 1.0 out of 5 stars 格式）</span>
+  </div>
+  <div id="msg"></div>
+
+  <div id="aiPanel">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+      <strong>可选升级：接入大模型 API（处理复杂长评、否定转折与多因拆解）</strong>
+      <span style="font-size:12px;color:#54707d">不填 Key 也可直接用离线模型；填入后仅在当前浏览器会话内存调用，不落盘</span>
+    </div>
+    <div class="presets" style="margin-top:8px">
+      <span style="font-size:12px;color:#54707d;line-height:26px">快捷预设：</span>
+      <button type="button" onclick="applyPreset('deepseek')">DeepSeek</button>
+      <button type="button" onclick="applyPreset('qwen')">通义千问 DashScope</button>
+      <button type="button" onclick="applyPreset('openai')">OpenAI</button>
+    </div>
+    <div class="grid-form">
+      <div class="field"><label>API Base URL（OpenAI 兼容）</label><input type="text" id="apiBase" value="https://api.deepseek.com/v1"></div>
+      <div class="field"><label>模型名称（Model）</label><input type="text" id="apiModel" value="deepseek-chat"></div>
+      <div class="field"><label>API Key（仅当前页面内存使用）</label><input type="password" id="apiKey" placeholder="sk-...（选填）"></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <button type="button" class="accent" id="runLlmBtn" onclick="runLlmBatch()">用大模型重跑当前低星评论</button>
+      <button type="button" onclick="resetToLocal()">切回本地离线模型</button>
+      <button type="button" onclick="togglePrompt()">查看结构化 Prompt 模板</button>
+      <span id="llmStatus" style="font-size:12.5px;color:#007565"></span>
+    </div>
+    <pre class="prompt-box" id="promptBox"></pre>
+  </div>
+</header>
+
+<main id="dashboard"></main>
+
+<script>
+const sampleA = "product,stars,review\nModel A,1,Bluetooth disconnects every morning right in the middle of printing USPS 4x6 shipping labels.\nModel A,2,My iPhone cannot pair via Bluetooth after the latest update and keeps timing out.\nModel A,1,Lost wireless connection after every single job and have to restart the printer constantly.\nModel A,2,Wifi setup drops daily and reconnect takes forever when batch printing FBA labels.\nModel A,1,Lost wireless connection after every single job and have to restart the printer constantly.\nModel A,1,Labels jam inside the feed roller whenever I load fanfold 4x6 thermal labels.\nModel A,2,Barcodes come out too faint for the UPS driver to scan at pickup.\nModel A,5,Fast shipping and prints crisp 4x6 labels for my Etsy shop.\nModel B,1,It skips two 4x6 labels every time I print and wastes half the roll.\nModel B,2,Paper jams constantly on long runs even with standard thermal shipping labels.\nModel B,1,Feed roller gets stuck and pulls labels crooked after ten sheets.\nModel B,2,Labels are still misaligned after running auto calibration three times.\nModel B,2,Windows 11 driver fails to install and USB port is not recognized at all.\nModel B,1,\"No Bluetooth issues at all, but it skips every third label and wastes paper.\"\nModel B,1,\"Very disappointed, total waste of money and returning tomorrow.\"\nModel B,3,\"Average print speed, works okay for occasional packages.\"\nModel C,1,Print is super blurry and the USPS tracking barcode is completely unreadable.\nModel C,2,The barcode looks faded with white streaks down the middle of every shipping label.\nModel C,1,Text is way too light to read even when darkness is turned up to maximum.\nModel C,2,MacOS Sonoma driver installation failed and the setup installer crashes immediately.\nModel C,1,The mobile app requires a monthly subscription fee just to unlock basic label templates.\nModel C,2,Arrived with a cracked cover and missing power adapter inside the box.\nModel C,2,Bluetooth pairing failed on both Android and iPhone out of the box.\nModel C,4,Good value for small business shipping.\nModel C,0,Corrupted export row";
+
+const cats = [
+  ['连接中断或配对失败', '客服先区分首次配对失败与使用中断连，记录手机系统（iOS/Android）与连接方式，在详情页和随箱卡补充重连步骤。'],
+  ['走纸卡纸与定位', '仓库用 4×6 卷纸和折叠纸连续试打 10 张，记录跳张或偏移位置，核对装纸方向、传感器清洁与自动校准流程。'],
+  ['打印清晰度与条码', '固定标签纸和 USPS/UPS 源文件，测试不同浓度档位并用扫码枪实测，排查打印头积尘或加热不均白线。'],
+  ['驱动与系统兼容', '技术支持按 Windows 11 / macOS 最新版实测安装包与 USB 识别，在商品页和下载中心标注已验证系统版本。'],
+  ['软件与收费限制', '核实 App 免费功能与会员收费边界，在主图/五点提前写清是否需付费或强制注册，避免预期落差差评。'],
+  ['包装破损与硬件故障', '转交售后与品控核查外箱缓冲跌落、电源配件漏装及通电老化测试，统计是否集中在特定批次或 FBA 仓。']
+];
+
+const LLM_SYSTEM_PROMPT = `你是 Amazon 美国站热敏标签打印机电商运营分析师。请对输入的多条低星英文评论逐条做结构化归因。
+允许的主因类别（category 必须严格从以下 7 项中选 1 项）：
+1. 连接中断或配对失败
+2. 走纸卡纸与定位
+3. 打印清晰度与条码
+4. 驱动与系统兼容
+5. 软件与收费限制
+6. 包装破损与硬件故障
+7. 待复核（仅用于无具体故障信息、纯情绪吐槽的评论）
+
+判断规则：
+- 严格识别否定句与转折句（例如 "No Bluetooth issue, but skips labels" 主因是「走纸卡纸与定位」，不是蓝牙）。
+- 若一条评论同时提及多个问题，选影响最核心的 1 个为主因，其余写入 secondary_tags。
+- reason 用 15-30 字中文概括评论具体槽点，严禁编造原文未提及的信息。
+- action 给出 1 条具体可执行的运营/客服/品控核查动作（20-40 字中文）。
+
+仅输出合法 JSON 对象，格式为：
+{"items":[{"id":0,"category":"...","secondary_tags":[],"reason":"...","action":"..."}]}`;
+
+document.getElementById('promptBox').textContent = LLM_SYSTEM_PROMPT;
+
+const weights = {"account": [-0.095557, -0.080602, -0.077455, -0.088054, 0.43417, -0.092502], "adapter": [-0.108471, -0.091798, -0.088573, -0.15429, -0.083311, 0.526443], "alignment": [-0.106708, 0.473474, -0.086932, -0.09516, -0.081566, -0.103108], "android": [0.303349, -0.045833, -0.044517, -0.119606, -0.042297, -0.051097], "app": [-0.377988, -0.320466, -0.308156, -0.349334, 1.722612, -0.366667], "arrival": [-0.186564, -0.154407, -0.148295, -0.169935, -0.138302, 0.797503], "arrived": [-0.107665, -0.087235, -0.083256, -0.098681, -0.081857, 0.458695], "auto": [-0.079786, 0.380902, -0.066138, -0.095175, -0.062389, -0.077415], "barcode": [-0.260249, -0.219572, 1.168428, -0.23998, -0.198353, -0.250273], "barcodes": [-0.15044, -0.125927, 0.672617, -0.137958, -0.113124, -0.145168], "blank": [-0.078055, -0.0654, 0.377089, -0.072368, -0.08769, -0.073576], "bluetooth": [1.739553, -0.310999, -0.300107, -0.4913, -0.28219, -0.354957], "blurry": [-0.107373, -0.090705, 0.481286, -0.098817, -0.080568, -0.103824], "box": [-0.189938, -0.160783, -0.155215, -0.200894, -0.145984, 0.852815], "broken": [-0.186452, -0.182049, -0.189648, -0.171741, -0.14274, 0.872631], "burning": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "cable": [-0.058189, -0.050576, -0.049088, -0.082418, -0.046634, 0.286906], "calibration": [-0.329937, 1.481522, -0.265114, -0.319466, -0.251291, -0.315715], "charges": [-0.219161, -0.184715, -0.164749, -0.201752, 0.982626, -0.212248], "chromebook": [-0.106868, -0.089301, -0.08732, 0.569948, -0.082155, -0.204303], "clarity": [-0.132723, -0.111328, 0.592411, -0.121761, -0.098412, -0.128187], "compatibility": [-0.148895, -0.124452, -0.11972, 0.648462, -0.112061, -0.143334], "connect": [0.92043, -0.179785, -0.172356, -0.198437, -0.1603, -0.209552], "connection": [1.08832, -0.344349, -0.332727, 0.293408, -0.313501, -0.391151], "constantly": [0.277126, -0.048295, -0.046931, -0.083473, -0.04464, -0.053787], "cost": [-0.113456, -0.095753, -0.092348, -0.104578, 0.516002, -0.109867], "cover": [-0.131749, -0.110207, -0.106127, -0.118476, -0.099351, 0.565909], "cracked": [-0.229903, -0.191888, -0.184613, -0.208863, -0.174846, 0.990114], "crashed": [-0.100315, -0.081767, -0.081018, 0.429759, -0.076012, -0.090648], "crashes": [-0.148895, -0.124452, -0.11972, 0.648462, -0.112061, -0.143334], "crooked": [-0.213898, 0.951581, -0.172584, -0.196653, -0.163381, -0.205065], "daily": [0.647034, -0.127053, -0.122157, -0.136818, -0.114177, -0.146828], "damaged": [-0.284607, -0.26373, -0.268134, -0.262128, -0.218235, 1.296835], "dark": [-0.116313, -0.097912, 0.520071, -0.106857, -0.086499, -0.11249], "darkness": [-0.202339, -0.170912, 0.909552, -0.186256, -0.154557, -0.195488], "dead": [-0.291224, -0.24327, -0.234168, -0.266384, -0.219236, 1.254282], "defect": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "defective": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "detected": [-0.335369, -0.099124, -0.095848, 0.733015, -0.090407, -0.112267], "disconnected": [0.584866, -0.116835, -0.112278, -0.115595, -0.104872, -0.135287], "disconnects": [0.438806, -0.087707, -0.084551, -0.086676, -0.079384, -0.100487], "driver": [-0.344818, -0.31282, -0.285474, 1.635927, -0.268713, -0.424102], "drivers": [-0.17031, -0.141962, -0.136519, 0.740311, -0.127613, -0.163907], "drops": [0.92416, -0.175348, -0.169088, -0.220291, -0.158818, -0.200615], "error": [-0.242885, -0.203271, -0.196957, 1.062225, -0.184875, -0.234237], "extra": [-0.244731, -0.205874, -0.190004, -0.225174, 1.102684, -0.236902], "faded": [-0.168311, -0.181881, 0.876781, -0.15563, -0.165985, -0.204974], "failed": [0.299116, -0.317118, -0.306459, 0.973403, -0.288849, -0.360093], "fails": [-0.137185, 0.310091, -0.113894, 0.178271, -0.107598, -0.129685], "faint": [-0.15044, -0.125927, 0.672617, -0.137958, -0.113124, -0.145168], "fanfold": [-0.112484, 0.496723, -0.089085, -0.103231, -0.085465, -0.106457], "fee": [-0.07147, -0.060713, -0.189449, -0.066791, 0.456232, -0.06781], "feed": [-0.234398, 1.043808, -0.190041, -0.21511, -0.178263, -0.225995], "firmware": [-0.224142, -0.114028, -0.109921, 0.681851, -0.103164, -0.130595], "forced": [-0.095557, -0.080602, -0.077455, -0.088054, 0.43417, -0.092502], "forever": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "gets": [-0.101479, 0.453175, -0.082775, -0.093269, -0.077864, -0.097788], "hardware": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "head": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "hidden": [-0.10958, -0.092358, -0.082375, -0.100876, 0.491313, -0.106124], "incompatible": [-0.080237, -0.070941, -0.06938, 0.362775, -0.065337, -0.07688], "ink": [-0.116313, -0.097912, 0.520071, -0.106857, -0.086499, -0.11249], "inside": [-0.224532, 0.611957, -0.09158, -0.102396, -0.086419, -0.107029], "install": [-0.157713, -0.152578, -0.128774, 0.703204, -0.121221, -0.142918], "installation": [-0.192623, -0.096633, -0.093259, 0.580581, -0.087751, -0.110315], "installer": [-0.148895, -0.124452, -0.11972, 0.648462, -0.112061, -0.143334], "iphone": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "jam": [-0.112484, 0.496723, -0.089085, -0.103231, -0.085465, -0.106457], "jams": [-0.224532, 0.611957, -0.09158, -0.102396, -0.086419, -0.107029], "keeps": [0.612185, -0.105006, -0.10125, -0.190727, -0.095073, -0.120129], "label": [-0.355311, -0.338474, 1.262404, -0.329041, 0.141901, -0.381478], "labels": [-0.380731, 1.763906, -0.347475, -0.350993, -0.292214, -0.392493], "lid": [-0.078788, -0.094814, -0.106392, -0.07306, -0.060883, 0.413937], "light": [-0.202339, -0.170912, 0.909552, -0.186256, -0.154557, -0.195488], "locked": [-0.13456, -0.113002, -0.108519, -0.123713, 0.609917, -0.130123], "login": [-0.095557, -0.080602, -0.077455, -0.088054, 0.43417, -0.092502], "long": [-0.095846, 0.448319, -0.082866, -0.093552, -0.07789, -0.098164], "lost": [0.534378, -0.091924, -0.088698, -0.165407, -0.083381, -0.104968], "mac": [-0.27286, -0.167573, -0.162639, 0.943356, -0.153088, -0.187196], "macos": [-0.17031, -0.141962, -0.136519, 0.740311, -0.127613, -0.163907], "maximum": [-0.083156, -0.070916, 0.375963, -0.076895, -0.064502, -0.080494], "middle": [-0.092489, -0.07664, 0.443579, -0.085317, -0.102142, -0.086991], "misaligned": [-0.218228, 1.036658, -0.216031, -0.19885, -0.165636, -0.237912], "missing": [-0.273528, -0.231676, -0.224981, 0.33324, -0.2121, 0.609046], "mobile": [-0.095557, -0.080602, -0.077455, -0.088054, 0.43417, -0.092502], "monthly": [-0.290631, -0.245428, -0.354199, -0.268543, 1.438858, -0.280057], "morning": [0.438806, -0.087707, -0.084551, -0.086676, -0.079384, -0.100487], "offset": [-0.186493, 0.854376, -0.15307, -0.190334, -0.143955, -0.180523], "overheating": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "package": [-0.098155, -0.081681, -0.078486, -0.090387, -0.075495, 0.424204], "paid": [-0.188671, -0.159376, -0.153177, -0.174031, 0.858096, -0.182841], "pair": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "pairing": [0.715881, -0.106457, -0.103278, -0.289029, -0.097934, -0.119183], "paper": [-0.320378, 1.060276, -0.174446, -0.195949, -0.16431, -0.205194], "pay": [-0.131275, -0.11012, -0.097656, -0.120596, 0.586682, -0.127035], "payment": [-0.095557, -0.080602, -0.077455, -0.088054, 0.43417, -0.092502], "paywall": [-0.191114, -0.161204, -0.154911, -0.176108, 0.868341, -0.185004], "phone": [0.991761, -0.280884, -0.165927, -0.189994, -0.154719, -0.200237], "plan": [-0.13456, -0.113002, -0.108519, -0.123713, 0.609917, -0.130123], "poor": [-0.132723, -0.111328, 0.592411, -0.121761, -0.098412, -0.128187], "port": [-0.119488, -0.114604, -0.110353, 0.579717, -0.103407, -0.131865], "power": [-0.294696, -0.249535, -0.240872, -0.348377, -0.22667, 1.36015], "premium": [-0.10958, -0.092358, -0.082375, -0.100876, 0.491313, -0.106124], "print": [-0.318151, -0.267432, 1.450786, -0.292946, -0.266669, -0.305587], "printer": [0.76723, 0.331073, -0.257507, -0.292391, -0.241138, -0.307266], "problem": [-0.132919, 0.590633, -0.107267, -0.121841, -0.100399, -0.128207], "pulls": [-0.080979, 0.360948, -0.065317, -0.074812, -0.062983, -0.076858], "rattling": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "recognized": [-0.119488, -0.114604, -0.110353, 0.579717, -0.103407, -0.131865], "reconnect": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "required": [-0.213791, -0.181175, -0.174192, -0.19755, 0.974102, -0.207395], "roll": [-0.141667, 0.62996, -0.114474, -0.129964, -0.107253, -0.136602], "roller": [-0.101479, 0.453175, -0.082775, -0.093269, -0.077864, -0.097788], "runs": [-0.095846, 0.448319, -0.082866, -0.093552, -0.07789, -0.098164], "scan": [-0.259535, -0.218069, 1.163023, -0.238367, -0.196413, -0.250638], "setup": [-0.242885, -0.203271, -0.196957, 1.062225, -0.184875, -0.234237], "sheets": [-0.141667, 0.62996, -0.114474, -0.129964, -0.107253, -0.136602], "shipping": [-0.26687, 0.178976, 0.420806, -0.247345, -0.243681, 0.158114], "skipping": [-0.141667, 0.62996, -0.114474, -0.129964, -0.107253, -0.136602], "skips": [-0.112484, 0.496723, -0.089085, -0.103231, -0.085465, -0.106457], "smell": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "smudged": [-0.116313, -0.097912, 0.520071, -0.106857, -0.086499, -0.11249], "software": [-0.148895, -0.124452, -0.11972, 0.648462, -0.112061, -0.143334], "sonoma": [-0.17031, -0.141962, -0.136519, 0.740311, -0.127613, -0.163907], "stopped": [-0.10466, -0.088862, -0.085873, -0.096449, -0.080934, 0.456779], "streaks": [-0.263815, -0.22071, 1.209246, -0.243239, -0.230128, -0.251354], "stuck": [-0.197325, 0.901494, -0.165641, -0.186821, -0.155755, -0.195953], "subscription": [-0.273136, -0.230553, -0.221882, -0.25181, 1.241925, -0.264544], "takes": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "template": [-0.13456, -0.113002, -0.108519, -0.123713, 0.609917, -0.130123], "templates": [-0.202745, -0.170833, -0.287106, -0.187386, 1.042914, -0.194845], "text": [-0.202339, -0.170912, 0.909552, -0.186256, -0.154557, -0.195488], "thermal": [-0.167758, -0.139829, -0.134506, -0.153323, -0.125773, 0.72119], "time": [-0.112484, 0.496723, -0.089085, -0.103231, -0.085465, -0.106457], "timing": [0.612185, -0.105006, -0.10125, -0.190727, -0.095073, -0.120129], "tracking": [-0.096139, -0.081273, 0.432426, -0.088506, -0.073578, -0.09293], "turn": [-0.128036, -0.10716, -0.103211, -0.111669, -0.096726, 0.546801], "unable": [0.709111, -0.138705, -0.133346, -0.152187, -0.124606, -0.160267], "unit": [-0.10466, -0.088862, -0.085873, -0.096449, -0.080934, 0.456779], "unlock": [-0.122474, -0.102515, -0.098401, -0.112378, 0.554001, -0.118234], "unreadable": [-0.203512, -0.171977, 0.913712, -0.187323, -0.154145, -0.196754], "update": [-0.224142, -0.114028, -0.109921, 0.681851, -0.103164, -0.130595], "ups": [-0.109096, -0.092141, 0.490406, -0.10041, -0.083289, -0.10547], "usb": [-0.454857, -0.213728, -0.206201, 1.312732, -0.193814, -0.244132], "usps": [-0.096139, -0.081273, 0.432426, -0.088506, -0.073578, -0.09293], "wastes": [-0.141667, 0.62996, -0.114474, -0.129964, -0.107253, -0.136602], "white": [-0.055013, -0.046158, 0.245596, -0.051065, -0.041487, -0.051873], "wifi": [0.647034, -0.127053, -0.122157, -0.136818, -0.114177, -0.146828], "windows": [-0.151389, -0.149629, -0.124993, 0.687208, -0.118024, -0.143173], "wireless": [0.811504, -0.140219, -0.135629, -0.24888, -0.128021, -0.158755], "wirelessly": [0.92043, -0.179785, -0.172356, -0.198437, -0.1603, -0.209552], "wont": [-0.128036, -0.10716, -0.103211, -0.111669, -0.096726, 0.546801], "working": [-0.10466, -0.088862, -0.085873, -0.096449, -0.080934, 0.456779]};
+const bias = [0.199155, -0.070492, -0.125968, 0.064124, -0.212882, 0.146062];
+
+const words = s => [...new Set(s.toLowerCase().match(/[a-z]{2,}/g) || [])];
+
+function predictLocal(s) {
+  const logits = bias.slice();
+  const hitCats = new Set();
+  for (const w of words(s)) {
+    if (Object.hasOwn(weights, w)) {
+      const wv = weights[w];
+      let bestC = 0;
+      for (let i = 1; i < wv.length; i++) if (wv[i] > wv[bestC]) bestC = i;
+      if (wv[bestC] > 0.35) hitCats.add(bestC);
+      wv.forEach((v, i) => logits[i] += v);
+    }
+  }
+  const probs = logits.map(x => Math.exp(x));
+  const sum = probs.reduce((a, b) => a + b, 0);
+  const ranked = probs.map((x, i) => [i, x / sum]).sort((a, b) => b[1] - a[1]);
+  const hasContrast = /\b(but|however|although|except|no|not|never|without)\b/i.test(s);
+  if (hasContrast && hitCats.size >= 2) {
+    return { k: -1, prob: ranked[0][1], flag: '含转折/多因', reason: '检测到转折或跨类词（原倾向：' + cats[ranked[0][0]][0] + '），建议人工确认或切换大模型', tags: [] };
+  }
+  if (ranked[0][1] < 0.38 || (ranked[0][1] - ranked[1][1]) < 0.14) {
+    return { k: -1, prob: ranked[0][1], flag: '置信度低', reason: '未命中明确故障词或类别接近，留给人工复核', tags: [] };
+  }
+  return { k: ranked[0][0], prob: ranked[0][1], flag: '', reason: '', tags: [] };
+}
+
+function parseCSV(s) {
+  const out = []; let r = [], v = '', q = false;
+  for (let j = 0; j < s.length; j++) {
+    const c = s[j];
+    if (c === '"') {
+      if (q && s[j + 1] === '"') { v += c; j++; } else q = !q;
+    } else if (!q && (c === ',' || c === '\n')) {
+      r.push(v.trim()); v = '';
+      if (c === '\n') { if (r.some(Boolean)) out.push(r); r = []; }
+    } else if (c !== '\r') {
+      v += c;
+    }
+  }
+  if (q) throw Error('CSV 引号未闭合');
+  r.push(v.trim());
+  if (r.some(Boolean)) out.push(r);
+  return out;
+}
+
+function findCol(head, aliases) {
+  const lower = head.map(h => h.replace(/^\ufeff/, '').trim().toLowerCase());
+  for (const a of aliases) {
+    const i = lower.indexOf(a);
+    if (i !== -1) return i;
+  }
+  return -1;
+}
+
+function parseStar(raw) {
+  if (raw == null) return null;
+  const m = String(raw).trim().match(/^([1-5])(?:\.0)?(?:\s*(?:out\s+of\s+5|\/\s*5|星|★|stars?))?/i);
+  if (!m) return null;
+  // 防止 "12" 被误解析为 1
+  if (/^\d{2,}/.test(String(raw).trim())) return null;
+  return Number(m[1]);
+}
+
+const esc = s => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const title = k => cats[k]?.[0] || '待复核';
+
+let rows = [], meta = {}, currentFilter = 'all', currentEngine = 'local';
+
+function run(csvText, name) {
+  const parsed = parseCSV(csvText);
+  if (parsed.length < 2) throw Error('CSV 内容为空或缺少数据行');
+  const head = parsed[0], data = parsed.slice(1);
+  const ip = findCol(head, ['product', 'model', 'asin', 'sku', '型号', '产品', '竞品']);
+  const is = findCol(head, ['stars', 'rating', 'star', 'score', '星级', '评分']);
+  const ir = findCol(head, ['review', 'body', 'content', 'text', 'comment', 'review_body', '评论', '评论内容']);
+  if (ip === -1 || is === -1 || ir === -1) {
+    throw Error('未识别到必需列：请包含产品(product/model/asin)、星级(stars/rating)、评论(review/body)');
+  }
+  const seen = new Set();
+  let bad = 0, dup = 0, other = 0;
+  const res = [];
+  for (const a of data) {
+    const p = (a[ip] || '').trim();
+    const n = parseStar(a[is]);
+    const t = (a[ir] || '').trim();
+    if (!p || !t || n === null) { bad++; continue; }
+    const key = JSON.stringify([p.toLowerCase(), n, t.toLowerCase().replace(/\s+/g, ' ')]);
+    if (seen.has(key)) { dup++; continue; }
+    seen.add(key);
+    if (n > 2) { other++; continue; }
+    const pred = predictLocal(t);
+    res.push({
+      p, n: String(n), t,
+      k: pred.k, orig: pred.k,
+      prob: pred.prob, flag: pred.flag,
+      reason: pred.reason, tags: pred.tags,
+      customAction: '', engine: '本地轻量模型', edited: false
+    });
+  }
+  rows = res;
+  currentFilter = 'all';
+  currentEngine = 'local';
+  meta = {
+    name, total: data.length, bad, dup, other,
+    matchedCols: `${head[ip]} / ${head[is]} / ${head[ir]}` + (head.length > 3 ? `（共 ${head.length} 列，已自动忽略无关列）` : '')
+  };
+  document.getElementById('engineBadge').textContent = '当前引擎：本地轻量模型（离线零配置）';
+  document.getElementById('msg').textContent = '';
+  document.getElementById('llmStatus').textContent = '';
+  render();
+}
+
+function setFilter(f) { currentFilter = f; render(); }
+
+function onCategoryChange(idx, val) {
+  rows[idx].k = Number(val);
+  rows[idx].edited = true;
+  render();
+}
+
+function render() {
+  const ps = [...new Set(rows.map(r => r.p))];
+  const count = (k, p) => rows.filter(r => r.k === k && (!p || r.p === p)).length;
+  const order = cats.map((_, i) => i).sort((a, b) => count(b) - count(a));
+  const maxC = count(order[0]);
+  const top = maxC > 0 ? order.filter(i => count(i) === maxC) : [];
+  const pendingCount = count(-1);
+  const editedCount = rows.filter(r => r.edited).length;
+
+  const filtered = rows.map((r, i) => ({ ...r, idx: i })).filter(r => {
+    if (currentFilter === 'pending') return r.k === -1;
+    if (currentFilter.startsWith('p:')) return r.p === currentFilter.slice(2);
+    return true;
+  });
+
+  const summaryHtml = `
+    <section>
+      <div class="stats-strip">
+        <strong>${esc(meta.name)}</strong>
+        <span class="stat-chip">原始 ${meta.total}</span>
+        <span class="stat-chip">无效 ${meta.bad}</span>
+        <span class="stat-chip">重复 ${meta.dup}</span>
+        <span class="stat-chip">排除 3–5 星 ${meta.other}</span>
+        <span class="stat-chip hi">低星有效 ${rows.length} 条</span>
+        <span class="stat-chip ${pendingCount ? 'warn' : ''}">待复核 ${pendingCount} 条</span>
+        ${editedCount ? `<span class="stat-chip">已人工修正 ${editedCount} 条</span>` : ''}
+      </div>
+      <div style="font-size:12px;color:#5c7481;margin:-6px 0 10px">字段自动映射：${esc(meta.matchedCols)}</div>
+      <h2>${top.length ? '最多反馈 · ' + top.map(title).join(' / ') + '（按低星评论主因计数）' : '暂无可归类的低星评论'}</h2>
+      ${top.map(k => `<div class="action-box"><b class="em">${count(k)} 条 · ${title(k)}</b>：${cats[k][1]}</div>`).join('')}
+    </section>`;
+
+  const compareHtml = `
+    <section style="overflow:auto">
+      <h2>竞品问题分布对比</h2>
+      <aside>各列为该款低星样本中的条数及占比（分母为该款低星有效条数，不可推算整体差评率）。内置示例为贴合真实 Amazon 场景构造的测试样本。</aside>
+      <table>
+        <tr>
+          <th>主要问题</th>
+          <th style="width:220px">总条数</th>
+          ${ps.map(p => `<th>${esc(p)} · ${rows.filter(r => r.p === p).length} 条</th>`).join('')}
+        </tr>
+        ${[...order, -1].map(k => {
+          const c = count(k);
+          if (k !== -1 && c === 0 && rows.length > 0 && currentEngine === 'local') {}
+          return `<tr>
+            <td>${title(k)}</td>
+            <td><span class="bar" style="width:${Math.round(150 * c / Math.max(1, rows.length))}px;background:${k === -1 ? '#d98a1b' : '#119981'}"></span>${c}</td>
+            ${ps.map(p => {
+              const pt = rows.filter(r => r.p === p).length || 1;
+              const pc = count(k, p);
+              return `<td>${pc}　<span style="color:#657d8a">${Math.round(100 * pc / pt)}%</span></td>`;
+            }).join('')}
+          </tr>`;
+        }).join('')}
+      </table>
+    </section>`;
+
+  const reviewHtml = `
+    <section>
+      <h2>逐条复核与人工纠偏</h2>
+      <aside>优先筛选「仅看待复核」处理转折/模糊评论；下拉修改分类后，上方汇总与建议实时重算，导出 CSV 保留「初判」与「复核结果」。</aside>
+      <div class="filters no-print">
+        <button class="${currentFilter === 'all' ? 'active' : ''}" onclick="setFilter('all')">全部 (${rows.length})</button>
+        <button class="${currentFilter === 'pending' ? 'active' : ''}" onclick="setFilter('pending')">仅看待复核 (${pendingCount})</button>
+        ${ps.map(p => `<button class="${currentFilter === 'p:' + p ? 'active' : ''}" onclick="setFilter('p:${esc(p)}')">${esc(p)} (${rows.filter(r => r.p === p).length})</button>`).join('')}
+      </div>
+      <table>
+        <tr><th style="width:92px">竞品</th><th style="width:52px">星级</th><th>英文原文与 AI 判定备注</th><th style="width:190px">主因分类（可修正）</th></tr>
+        ${filtered.map(r => `<tr>
+          <td><strong>${esc(r.p)}</strong></td>
+          <td>${r.n}★</td>
+          <td>
+            <div>${esc(r.t)}</div>
+            <div>
+              ${r.engine === '大模型 API' ? '<span class="tag ai">大模型已精判</span>' : ''}
+              ${r.flag ? `<span class="tag warn">${esc(r.flag)}</span>` : ''}
+              ${r.edited ? '<span class="tag edit">已人工复核</span>' : ''}
+              ${(r.tags || []).map(tg => `<span class="tag ok">次因：${esc(tg)}</span>`).join('')}
+            </div>
+            ${r.reason ? `<div class="sub-note">判定说明：${esc(r.reason)}</div>` : ''}
+            ${r.customAction ? `<div class="sub-note" style="color:#007565">建议动作：${esc(r.customAction)}</div>` : ''}
+          </td>
+          <td>
+            <select onchange="onCategoryChange(${r.idx}, this.value)">
+              ${[-1, ...cats.keys()].map(k => `<option value="${k}" ${k === r.k ? 'selected' : ''}>${title(k)}</option>`).join('')}
+            </select>
+            <span class="print-only">${title(r.k)}</span>
+          </td>
+        </tr>`).join('')}
+      </table>
+    </section>`;
+
+  document.getElementById('dashboard').innerHTML = summaryHtml + compareHtml + reviewHtml;
+}
+
+function toggleAiPanel() {
+  const p = document.getElementById('aiPanel');
+  const open = p.classList.toggle('open');
+  document.getElementById('aiToggleBtn').textContent = open ? '大模型 API 引擎 / Prompt ▴' : '大模型 API 引擎 / Prompt ▾';
+}
+
+function togglePrompt() {
+  document.getElementById('promptBox').classList.toggle('open');
+}
+
+function applyPreset(name) {
+  const map = {
+    deepseek: ['https://api.deepseek.com/v1', 'deepseek-chat'],
+    qwen: ['https://dashscope.aliyuncs.com/compatible-mode/v1', 'qwen-plus'],
+    openai: ['https://api.openai.com/v1', 'gpt-4o-mini']
+  };
+  document.getElementById('apiBase').value = map[name][0];
+  document.getElementById('apiModel').value = map[name][1];
+}
+
+function resetToLocal() {
+  rows.forEach(r => {
+    const pred = predictLocal(r.t);
+    r.k = pred.k; r.orig = pred.k; r.prob = pred.prob;
+    r.flag = pred.flag; r.reason = pred.reason; r.tags = [];
+    r.customAction = ''; r.engine = '本地轻量模型'; r.edited = false;
+  });
+  currentEngine = 'local';
+  document.getElementById('engineBadge').textContent = '当前引擎：本地轻量模型（离线零配置）';
+  document.getElementById('llmStatus').textContent = '已切回本地离线模型。';
+  render();
+}
+
+async function runLlmBatch() {
+  const base = document.getElementById('apiBase').value.trim().replace(/\/+$/, '');
+  const model = document.getElementById('apiModel').value.trim();
+  const key = document.getElementById('apiKey').value.trim();
+  const st = document.getElementById('llmStatus');
+  if (!key) { st.textContent = '请先填写 API Key（不填也可继续使用离线模型）。'; return; }
+  if (!rows.length) { st.textContent = '当前没有可分析的低星评论。'; return; }
+  const btn = document.getElementById('runLlmBtn');
+  btn.disabled = true;
+  try {
+    const batchSize = 10;
+    const nameToIdx = Object.fromEntries(cats.map((c, i) => [c[0], i]));
+    for (let start = 0; start < rows.length; start += batchSize) {
+      const slice = rows.slice(start, start + batchSize).map((r, j) => ({
+        id: start + j, product: r.p, stars: r.n, review: r.t
+      }));
+      st.textContent = `正在调用 ${model} 分析第 ${start + 1}–${start + slice.length} / ${rows.length} 条…`;
+      const resp = await fetch(base + '/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+        body: JSON.stringify({
+          model,
+          temperature: 0.1,
+          response_format: { type: 'json_object' },
+          messages: [
+            { role: 'system', content: LLM_SYSTEM_PROMPT },
+            { role: 'user', content: JSON.stringify({ reviews: slice }) }
+          ]
+        })
+      });
+      if (!resp.ok) throw Error(`接口返回 HTTP ${resp.status}`);
+      const data = await resp.json();
+      const raw = data.choices?.[0]?.message?.content || '';
+      const jsonMatch = raw.match(/\{[\s\S]*\}/);
+      if (!jsonMatch) throw Error('模型未返回有效 JSON');
+      const parsed = JSON.parse(jsonMatch[0]);
+      for (const item of (parsed.items || [])) {
+        const row = rows[item.id];
+        if (!row) continue;
+        const k = Object.hasOwn(nameToIdx, item.category) ? nameToIdx[item.category] : -1;
+        row.k = k; row.orig = k; row.flag = k === -1 ? '待复核' : '';
+        row.reason = item.reason || '';
+        row.tags = Array.isArray(item.secondary_tags) ? item.secondary_tags : [];
+        row.customAction = item.action || '';
+        row.engine = '大模型 API';
+        row.edited = false;
+      }
+    }
+    currentEngine = 'llm';
+    document.getElementById('engineBadge').textContent = `当前引擎：大模型 API（${model}）`;
+    st.textContent = `已完成 ${rows.length} 条评论的大模型结构化精判。`;
+    render();
+  } catch (e) {
+    st.textContent = '大模型调用失败：' + e.message + '（已保留当前结果，可继续使用离线模型）';
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function save(name, s) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\ufeff', s], { type: 'text/csv;charset=utf-8' }));
+  a.download = name + '.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+}
+
+function csvCell(x) {
+  const s = String(x ?? '').replace(/^[=+@-]/, "'$&").replaceAll('"', '""');
+  return '"' + s + '"';
+}
+
+function downloadRows() {
+  const head = ['product', 'stars', 'review', '分析引擎', '初判', '复核结果', '标记/次要问题', '排查建议'];
+  const lines = [head, ...rows.map(r => [
+    r.p, r.n, r.t, r.engine, title(r.orig), title(r.k),
+    [r.flag, ...(r.tags || [])].filter(Boolean).join(' / '),
+    r.customAction || cats[r.k]?.[1] || '人工核查原文并决定归类'
+  ])].map(a => a.map(csvCell).join(',')).join('\r\n');
+  save('热敏打印机_低星复核明细', lines);
+}
+
+function loadSampleA() { run(sampleA, '模拟样本 A（标准 3 列）'); }
+
+document.getElementById('file').onchange = async (ev) => {
+  try {
+    const f = ev.target.files[0];
+    if (f) run(await f.text(), f.name);
+  } catch (e) {
+    document.getElementById('msg').textContent = e.message + '，已保留上次结果';
+  }
+  ev.target.value = '';
+};
+
+loadSampleA();
+</script>
+</body>
+</html>
